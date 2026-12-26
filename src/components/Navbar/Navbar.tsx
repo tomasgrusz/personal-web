@@ -1,7 +1,7 @@
 'use client';
 import styles from './Navbar.module.scss';
 import { motion } from 'framer-motion';
-import { BsGithub, BsLinkedin, BsPerson } from 'react-icons/bs';
+import { BsGithub, BsLinkedin, BsMastodon, BsPerson } from 'react-icons/bs';
 import { BiHomeAlt2, BiCarousel, BiCodeBlock, BiEnvelope } from 'react-icons/bi';
 
 import Link from 'next/link';
@@ -70,6 +70,16 @@ const Navbar = () => {
           title="GitHub"
         >
           <BsGithub />
+        </Link>
+        <Link
+          href="https://indieweb.social/@grusz"
+          rel="me"
+          aria-label="Visit @grusz on Mastodon"
+          target="_blank"
+          className={styles.link}
+          title="Mastodon"
+        >
+          <BsMastodon />
         </Link>
         <Link
           href="https://blog.grusz.dev/"

@@ -99,6 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 "https://twitter.com/gruszdev",
                 "https://www.linkedin.com/in/tomasgrusz/",
                 "https://github.com/tomasgrusz",
+                "https://indieweb.social/@grusz",
                 "https://grusz.dev",
                 "https://dev.to/gruszdev"
               ],
